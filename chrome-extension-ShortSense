@@ -1,0 +1,62 @@
+# Privacy Policy for ShortSense
+
+**Last updated: January 10, 2025**
+
+## Overview
+
+ShortSense ("the Extension") is a browser extension that helps users track their YouTube Shorts watch time and take mindful breaks. We are committed to protecting your privacy.
+
+## Data Collection
+
+**ShortSense does NOT collect any personal information.**
+
+- We do NOT collect your name, email, or any identifying information
+- We do NOT track your browsing history
+- We do NOT collect the content of videos you watch
+- We do NOT use analytics or tracking services
+- We do NOT share any data with third parties
+
+## Data Storage
+
+All data is stored **locally on your device** using Chrome's storage API. This includes:
+
+| Data | Purpose |
+|------|---------|
+| Watch time statistics | Track daily Shorts viewing time |
+| Session time | Determine when to show break reminders |
+| User preferences | Store your watch limit and break duration settings |
+
+This data **never leaves your browser** and is only accessible by the Extension.
+
+## Data Transmission
+
+**ShortSense does NOT transmit any data to external servers.**
+
+The Extension operates entirely offline and locally within your browser.
+
+## Permissions Used
+
+| Permission | Reason |
+|------------|--------|
+| `storage` | Save your settings and watch time locally |
+| `host_permissions` (youtube.com) | Detect Shorts pages and display break overlays |
+
+## Data Deletion
+
+You can delete all Extension data at any time by:
+1. Right-clicking the Extension icon → "Remove from Chrome"
+2. Or: Chrome Settings → Extensions → ShortSense → Remove
+
+## Changes to This Policy
+
+We may update this Privacy Policy from time to time. Any changes will be reflected in the "Last updated" date above.
+
+## Contact
+
+If you have any questions about this Privacy Policy, please contact us at:
+
+- GitHub Issues: [https://github.com/iingenieur/chrome_youtube_shorts_blocker/issues](https://github.com/iingenieur/chrome_youtube_shorts_blocker/issues)
+
+---
+
+This Extension is open source and you can review the code at any time.
